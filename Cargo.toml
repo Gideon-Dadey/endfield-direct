@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/endfield-direct",
+    "crates/endfield-direct-exe",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+endfield-direct = { path = "crates/endfield-direct" }
+windows-sys = "0.59"

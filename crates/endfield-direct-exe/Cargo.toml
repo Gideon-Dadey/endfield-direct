@@ -1,0 +1,21 @@
+[package]
+name = "endfield-direct-exe"
+description = "Start Arknights: Endfield directly, without the launcher window."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "endfield-direct"
+path = "src/main.rs"
+
+[dependencies]
+endfield-direct.workspace = true
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+    "Win32_System_Registry",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
